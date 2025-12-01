@@ -21,7 +21,10 @@
           <a href="#projects" class="nav-link" aria-label="Projects">Projects</a>
           <a href="#achievements" class="nav-link" aria-label="Achievements">Achievements</a>
           <a href="#contact" class="nav-link" aria-label="Contact">Contact</a>
-          <a href="resume.pdf" class="resume-btn" target="_blank" aria-label="Download Resume PDF">Download Resume</a>
+          <a href="resume.pdf" class="resume-btn" target="blank" aria-label="Download Resume PDF">Download Resume</a>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+            <i class="fas fa-moon" id="theme-icon" aria-hidden="true"></i>
+          </button>
         </div>
         <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -36,10 +39,13 @@
         <div class="hero-content">
           <div>
             <h1 class="hero-title" tabindex="0">Hi, I'm Sanyam Jain</h1>
-            <h2 class="hero-subtitle">Web3 & Fullstack, AI Integration | Competitive Programming</h2>
+            <h2 class="hero-subtitle">Fullstack Development | Competitive Programming | Web3 & Blockchain | AI/ML</h2>
             <p class="hero-description">
-              IIT (BHU) student passionate about building scalable applications—Web3, AI, and dynamic web platforms. Currently pursuing IDD in Mathematical Sciences (CPI 9.40), with upcoming internship at Goldman Sachs. I engineer blockchain solutions, advanced web platforms, and agentic AI workflows. Competitive programming expert (Codeforces/CodeChef/AtCoder). Open for collaboration!
+              IIT (BHU) student building at the intersection of Web3 and AI. Won 1st place at AgentKit Gasless Hackathon. Currently pursuing IDD in Mathematical Sciences (CPI 9.40), with upcoming internship at Goldman Sachs (Summer 2026). I build gasless DeFi agents, blockchain fraud detection systems, and production-ready dApps. Expert competitive programmer (Codeforces Expert, CodeChef 5-Star). Open for hackathons, research, and collaboration!
             </p>
+            <div class="hero-winner-badge">
+              <i class="fa fa-trophy" aria-hidden="true"></i> 1st Place - AgentKit Gasless Hackathon Winner
+            </div>
             <div class="hero-buttons">
               <a href="#projects" class="btn btn-primary" aria-label="View Projects">Projects</a>
               <a href="https://www.linkedin.com/in/sanyam-jain-b7965b25a/" class="btn btn-secondary" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
@@ -51,8 +57,7 @@
             </div>
           </div>
           <div class="hero-image">
-            <!-- Replace with your real photo or SVG illustration for best results -->
-            <img src="https://avatars.githubusercontent.com/u/10644041?v=4" alt="Sanyam Jain Profile Photo" class="profile-photo" style="width:220px;height:220px;border-radius:50%;box-shadow:0 4px 24px rgba(0,0,0,0.12);border:4px solid #fff;object-fit:cover;" />
+            <img src="https://avatars.githubusercontent.com/u/117599674?v=4" alt="Sanyam Jain Profile Photo" class="profile-photo" style="width:220px;height:220px;border-radius:50%;box-shadow:0 4px 24px rgba(0,0,0,0.12);border:4px solid #fff;object-fit:cover;" />
           </div>
         </div>
       </div>
@@ -96,12 +101,20 @@
           </section>
           <aside class="about-stats" aria-label="Stats">
             <div class="stat-item">
-              <span class="stat-number">10+</span>
+              <span class="stat-number">15+</span>
               <span class="stat-label">Featured Projects</span>
             </div>
             <div class="stat-item">
               <span class="stat-number">1713</span>
               <span class="stat-label">Max CF Rating</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">🏆</span>
+              <span class="stat-label">Hackathon Winner</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2</span>
+              <span class="stat-label">UG Research Projects</span>
             </div>
           </aside>
         </div>
@@ -125,23 +138,31 @@
               <span class="skill-tag">Foundry</span>
               <span class="skill-tag">Ethereum</span>
               <span class="skill-tag">Smart Contracts</span>
-              <span class="skill-tag">Chainlink</span>
-              <span class="skill-tag">MetaMask</span>
-              <span class="skill-tag">Web3.js</span>
+              <span class="skill-tag">Chainlink VRF</span>
+              <span class="skill-tag">0xGasless SDK</span>
+              <span class="skill-tag">ERC-4337 (Account Abstraction)</span>
+              <span class="skill-tag">Avalanche</span>
+              <span class="skill-tag">Yellow Network</span>
+              <span class="skill-tag">Wagmi</span>
+              <span class="skill-tag">Viem</span>
               <span class="skill-tag">Ethers.js</span>
-              <span class="skill-tag">Ethereum Testnets</span>
+              <span class="skill-tag">MetaMask</span>
             </div>
           </div>
           <div class="skill-category" aria-label="Web Development">
             <h3><i class="fa fa-laptop" aria-hidden="true"></i> Web Development</h3>
             <div class="skill-items">
+              <span class="skill-tag">Next.js 14</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">TypeScript</span>
               <span class="skill-tag">Node.js</span>
               <span class="skill-tag">Express.js</span>
-              <span class="skill-tag">React</span>
+              <span class="skill-tag">Socket.IO</span>
               <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">MongoDB</span>
               <span class="skill-tag">REST APIs</span>
-              <span class="skill-tag">Bootstrap 5</span>
-              <span class="skill-tag">EJS</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">shadcn/ui</span>
             </div>
           </div>
           <div class="skill-category" aria-label="Programming">
@@ -156,11 +177,17 @@
           <div class="skill-category" aria-label="ML & AI Tools">
             <h3><i class="fa fa-robot" aria-hidden="true"></i> ML & AI Tools</h3>
             <div class="skill-items">
+              <span class="skill-tag">Google Gemini API</span>
+              <span class="skill-tag">AI Agents</span>
+              <span class="skill-tag">Graph Neural Networks (GCN)</span>
+              <span class="skill-tag">Node2Vec</span>
+              <span class="skill-tag">XGBoost</span>
               <span class="skill-tag">TensorFlow</span>
               <span class="skill-tag">Keras</span>
-              <span class="skill-tag">NumPy</span>
-              <span class="skill-tag">Pandas</span>
               <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">NetworkX</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
             </div>
           </div>
           <div class="skill-category" aria-label="Version Control">
@@ -182,8 +209,84 @@
           <p>Web3, fullstack, algorithmic tools, and UX-driven interfaces from my portfolio and GitHub.</p>
         </div>
         <div class="projects-grid">
+          <!-- Hackathon Winning Project -->
+          <article class="project-card featured hackathon-winner" aria-label="Gasless DeFi Pilot - Hackathon Winner">
+            <div class="project-image" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);"><i class="fa fa-trophy" aria-hidden="true"></i></div>
+            <div class="project-content">
+              <h3>🏆 Gasless DeFi Pilot <span class="winner-badge">1st Place - AgentKit Gasless Hackathon</span></h3>
+              <p>AI-powered DeFi strategist agent with gasless transactions. Users describe investment goals in plain English; Gemini AI plans and executes DeFi actions via 0xGasless AgentKit on Avalanche. Features 28 AI tools, copy trading, yield farming, and autonomous portfolio monitoring.<br>
+                <span class="project-tech-stack">
+                  <span class="tech-badge">0xGasless SDK</span>
+                  <span class="tech-badge">Gemini AI</span>
+                  <span class="tech-badge">Next.js</span>
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">ERC-4337</span>
+                  <span class="tech-badge">Avalanche</span>
+                </span>
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Sanyamjain2105/Gasless-DeFi-Pilot" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <!-- Research Project -->
+          <article class="project-card featured" aria-label="Ethereum Fraud Detection">
+            <div class="project-image" style="background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);"><i class="fa fa-shield" aria-hidden="true"></i></div>
+            <div class="project-content">
+              <h3>Ethereum Fraud Detection <span class="research-badge">UG Research Project</span></h3>
+              <p>Phishing detection on Ethereum using GCN & Node2Vec graph embeddings on EPTransNet dataset (2.97M nodes, 13.55M edges). Compared classical ML models with graph-based approaches. Achieved F1≈0.94 with Random Forest baseline.<br>
+                <span class="project-tech-stack">
+                  <span class="tech-badge">Python</span>
+                  <span class="tech-badge">GCN</span>
+                  <span class="tech-badge">Node2Vec</span>
+                  <span class="tech-badge">XGBoost</span>
+                  <span class="tech-badge">NetworkX</span>
+                  <span class="tech-badge">Scikit-learn</span>
+                </span>
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Sanyamjain2105/ETHEREUM_FRAUD_DETECTION" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <!-- ETHOnline Hackathon Project -->
+          <article class="project-card featured" aria-label="QuizChain - ETHOnline">
+            <div class="project-image" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);"><i class="fa fa-gamepad" aria-hidden="true"></i></div>
+            <div class="project-content">
+              <h3>QuizChain <span class="hackathon-badge">ETHOnline 2024</span></h3>
+              <p>Multiplayer quiz battle dApp where players stake tokens, compete in real-time trivia, and collect instant on-chain payouts. Built with Yellow Network for custody, ledger crediting, and state-channel messaging.<br>
+                <span class="project-tech-stack">
+                  <span class="tech-badge">Next.js 14</span>
+                  <span class="tech-badge">TypeScript</span>
+                  <span class="tech-badge">Yellow Network</span>
+                  <span class="tech-badge">Socket.IO</span>
+                  <span class="tech-badge">Wagmi</span>
+                </span>
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Lokesh2Arvind/Quizchain" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
+                <a href="https://quizchain-sable.vercel.app/" class="project-link" target="_blank" rel="noopener" aria-label="Live Demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
           <!-- Web3 Projects -->
-          <article class="project-card featured" aria-label="FundMe Decentralized App">
+          <article class="project-card featured" aria-label="Smart Lottery">
+            <div class="project-image"><i class="fa fa-cube" aria-hidden="true"></i></div>
+            <div class="project-content">
+              <h3>Smart Lottery</h3>
+              <p>Decentralized lottery system with provable randomness using Chainlink VRF, automated payouts, and transparent on-chain verification.<br>
+                <span class="project-tech-stack">
+                  <span class="tech-badge">Solidity</span>
+                  <span class="tech-badge">Foundry</span>
+                  <span class="tech-badge">Chainlink VRF</span>
+                </span>
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Sanyamjain2105/smart-lottery" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" aria-label="FundMe Decentralized App">
             <div class="project-image"><i class="fa fa-cube" aria-hidden="true"></i></div>
             <div class="project-content">
               <h3>FundMe Decentralized App</h3>
@@ -197,22 +300,6 @@
               </p>
               <div class="project-links">
                 <a href="https://github.com/Sanyamjain2105/fundMe" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
-              </div>
-            </div>
-          </article>
-          <article class="project-card featured" aria-label="Decentralized Lottery Smart Contract">
-            <div class="project-image"><i class="fa fa-cube" aria-hidden="true"></i></div>
-            <div class="project-content">
-              <h3>Decentralized Lottery Smart Contract</h3>
-              <p>Lottery system with provable randomness (Chainlink VRF), auto-payouts on Ethereum testnet.<br>
-                <span class="project-tech-stack">
-                  <span class="tech-badge">Solidity</span>
-                  <span class="tech-badge">Foundry</span>
-                  <span class="tech-badge">Chainlink</span>
-                </span>
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/Sanyamjain2105/Lottery" class="project-link" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub</a>
               </div>
             </div>
           </article>
@@ -325,8 +412,23 @@
           <p>Competitive programming, academic awards, certifications, and event leadership.</p>
         </div>
         <div class="achievements-grid">
+          <section class="achievement-category" aria-label="Hackathons & Web3">
+            <h3><i class="fa fa-rocket" aria-hidden="true"></i> Hackathons & Web3</h3>
+            <div class="achievement-item ">
+              <h4>🏆 1st Place – AgentKit Gasless Hackathon (2024)</h4>
+              <p>Built Gasless DeFi Pilot with AI agent for gasless transactions. Also contributed to Nansen integration for AgentKit repo.</p>
+            </div>
+            <div class="achievement-item">
+              <h4>ETHOnline 2024 – QuizChain</h4>
+              <p>Built multiplayer quiz dApp with Yellow Network integration. Team: Lokesh, Krishnav & Sanyam</p>
+            </div>
+            <div class="achievement-item">
+              <h4>Open Source Contributor</h4>
+              <p>Contributed to 0xGasless AgentKit repository during hackathon</p>
+            </div>
+          </section>
           <section class="achievement-category" aria-label="Coding Achievements">
-            <h3><i class="fa fa-trophy" aria-hidden="true"></i> Coding</h3>
+            <h3><i class="fa fa-trophy" aria-hidden="true"></i> Competitive Programming</h3>
             <div class="achievement-item">
               <h4>Codeforces Expert</h4>
               <p>Max Rating: 1713, Global Rank 417</p>
@@ -358,10 +460,10 @@
           <section class="achievement-category" aria-label="Certifications">
             <h3><i class="fa fa-graduation-cap" aria-hidden="true"></i> Certifications</h3>
             <div class="achievement-item">
-              <h4>Blockchain Basics – Cyfrin Updraft (2025–26)</h4>
+              <h4>Blockchain Basics – Cyfrin Updraft (2025)</h4>
             </div>
             <div class="achievement-item">
-              <h4>Solidity Smart Contract Development – Cyfrin Updraft (2025–)</h4>
+              <h4>Solidity Smart Contract Development – Cyfrin Updraft (2025)</h4>
             </div>
           </section>
         </div>
@@ -422,7 +524,7 @@
   <!-- Footer -->
     <footer class="footer" aria-label="Footer">
       <div class="container footer-content">
-  <span>© 2025 Sanyam Jain &mdash; Last updated: September 14, 2025</span>
+  <span>© 2025 Sanyam Jain &mdash; Last updated: December 1, 2025</span>
         <nav class="footer-links" aria-label="Footer Links">
           <a href="https://www.linkedin.com/in/sanyam-jain-b7965b25a/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
           <a href="https://github.com/Sanyamjain2105" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
