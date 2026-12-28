@@ -1189,3 +1189,39 @@ textarea:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+/* Responsive refinements: preserve existing visual identity and navigation. */
+.nav-menu { gap: 1rem; }
+.resume-btn { white-space: nowrap; text-decoration:none; }
+section[id] { scroll-margin-top: 88px; }
+.hero { padding-top: 8rem; }
+.hero-buttons { flex-wrap: wrap; }
+.hero-description { color: rgba(255,255,255,.94); }
+.project-card, .skill-category, .achievement-category { min-width:0; overflow-wrap:anywhere; }
+.project-card.hackathon-winner::before { content:"🏆 WINNER"; background:var(--gold-gradient); }
+.more-projects { text-align:center; }
+.more-projects a,.achievement-item a,.contact-info a { color:var(--primary-color); font-weight:600; }
+.contact-actions { display:flex; gap: .75rem; flex-wrap:wrap; margin-top:1rem; }
+.contact-actions .btn { background:var(--primary-color); color:white; }
+.footer { background:#111827; color:#fff; }
+.hamburger { background:none; border:none; padding:.5rem; }
+a:focus-visible,button:focus-visible { outline:3px solid var(--accent-color); outline-offset:4px; }
+@media(max-width:1050px) {
+ .hamburger { display:flex; }
+ .nav-menu { display:none; position:absolute; top:100%; left:0; right:0; width:auto; background:var(--bg-primary); padding:1rem 2rem; flex-direction:column; align-items:stretch; gap:1rem; text-align:left; max-height:75vh; overflow-y:auto; }
+ .nav-menu.active { display:flex; }
+ .theme-toggle { margin:0; }
+}
+@media(max-width:768px) {
+ .hero-container { padding:0 1.25rem; }
+ .hero-description { margin-left:auto; margin-right:auto; }
+ .social-links { justify-content:center; }
+ .project-tech-stack { flex-direction:row; }
+ .projects-grid,.skills-grid,.achievements-grid { grid-template-columns:minmax(0,1fr); gap:1.25rem; }
+ .hero { min-height:auto; padding-bottom:4rem; }
+ .hero-buttons .btn { width:100%; justify-content:center; }
+ section { padding:3.5rem 0; }
+ .section-header { margin-bottom:2rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+ *,*::before,*::after { animation:none!important;transition:none!important;scroll-behavior:auto!important; }
+}
